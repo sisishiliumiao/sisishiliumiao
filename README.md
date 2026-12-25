@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm sisishiliumiao
 
-<!--
-**sisishiliumiao/sisishiliumiao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I want to build 100 vibe coding projects and share my progress here.
 
-Here are some ideas to get you started:
+微信公众号：地下室手机
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [vibe100](https://github.com/sisishiliumiao/vibe100) — 100 个 vibecoding 项目管理系统，复古像素终端风格的项目管理器
+- [electron-desktop-pet-template](https://github.com/sisishiliumiao/electron-desktop-pet-template) — Electron 桌面宠物可复用构建模板（主要对于猫咪）
+
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sisishiliumiao/sisishiliumiao/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sisishiliumiao/sisishiliumiao/output/github-snake.svg">
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sisishiliumiao/sisishiliumiao/output/github-snake.svg">
+</picture>
