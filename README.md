@@ -1,8 +1,6 @@
 # Hi, I'm sisishiliumiao
 
-I want to build 100 vibe coding projects and share my progress here.
-
-微信公众号：地下室手机
+其实我是一个天使但是很多人不知道这件事。
 
 ## Projects
 
