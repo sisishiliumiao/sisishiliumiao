@@ -15,3 +15,10 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sisishiliumiao/sisishiliumiao/output/github-snake.svg">
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sisishiliumiao/sisishiliumiao/output/github-snake.svg">
 </picture>
+
+
+## Coding Stats
+
+[![WakaTime](https://wakatime.com/badge/user/f3a44325-d5ee-4518-a528-679730935238.svg)](https://wakatime.com/@f3a44325-d5ee-4518-a528-679730935238)
+
+[![WakaTime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=f3a44325-d5ee-4518-a528-679730935238&layout=compact&langs_count=10)](https://wakatime.com/@f3a44325-d5ee-4518-a528-679730935238)
