@@ -21,4 +21,4 @@
 
 [![WakaTime](https://wakatime.com/badge/user/f3a44325-d5ee-4518-a528-679730935238.svg)](https://wakatime.com/@f3a44325-d5ee-4518-a528-679730935238)
 
-[![WakaTime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=f3a44325-d5ee-4518-a528-679730935238&layout=compact&langs_count=10)](https://wakatime.com/@f3a44325-d5ee-4518-a528-679730935238)
+[![WakaTime Stats](https://github-readme-stats-nine-bice-34.vercel.app/api/wakatime?username=f3a44325-d5ee-4518-a528-679730935238&layout=compact&theme=shadow_red&langs_count=16)](https://wakatime.com/@f3a44325-d5ee-4518-a528-679730935238)
