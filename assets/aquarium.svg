@@ -9,9 +9,12 @@
         <rect x="-28" y="-8" width="12" height="16" fill="#ed9b48"/>
         <rect x="-40" y="-16" width="12" height="12" fill="#ed9b48"/>
         <rect x="-40" y="4" width="12" height="12" fill="#ed9b48"/>
-        <animateTransform attributeName="transform"
-          type="rotate" values="-18 -16 0;18 -16 0;-18 -16 0"
-          dur="0.65s" repeatCount="indefinite"/>
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          values="-18 -16 0;18 -16 0;-18 -16 0"
+          dur="0.65s"
+          repeatCount="indefinite"/>
       </g>
 
       <!-- Body -->
@@ -36,7 +39,7 @@
     </g>
   </defs>
 
-  <!-- Pixel background -->
+  <!-- Background -->
   <rect width="1200" height="300" fill="#081b32"/>
 
   <!-- Distant pixel light -->
@@ -66,13 +69,13 @@
       <animateTransform
         attributeName="transform"
         type="translate"
-        values="0 0; 0 -140"
+        values="0 0; 0 -226"
         dur="5s"
         repeatCount="indefinite"/>
     </g>
 
     <!-- Four-pixel cross bubble -->
-    <g opacity=".6" fill="#9bd4e9">
+    <g opacity=".6">
       <rect x="783" y="234" width="6" height="6"/>
       <rect x="777" y="240" width="6" height="6"/>
       <rect x="789" y="240" width="6" height="6"/>
@@ -81,11 +84,10 @@
       <animateTransform
         attributeName="transform"
         type="translate"
-        values="0 0; 0 -160"
+        values="0 0; 0 -252"
         dur="7s"
         repeatCount="indefinite"/>
     </g>
-
   </g>
 
   <!-- Pixel seabed -->
@@ -104,9 +106,11 @@
     <rect x="220" y="254" width="16" height="8"/>
     <rect x="236" y="246" width="16" height="16"/>
     <rect x="252" y="254" width="12" height="8"/>
+
     <rect x="680" y="254" width="16" height="8"/>
     <rect x="696" y="246" width="16" height="16"/>
     <rect x="712" y="254" width="12" height="8"/>
+
     <rect x="1030" y="254" width="16" height="8"/>
     <rect x="1046" y="246" width="16" height="16"/>
   </g>
@@ -120,6 +124,7 @@
     <rect x="89" y="180" width="12" height="18"/>
     <rect x="77" y="230" width="12" height="40"/>
   </g>
+
   <g fill="#267d64">
     <rect x="110" y="240" width="12" height="30"/>
     <rect x="122" y="220" width="12" height="20"/>
@@ -136,6 +141,7 @@
     <rect x="1112" y="210" width="12" height="20"/>
     <rect x="1124" y="190" width="12" height="20"/>
   </g>
+
   <g fill="#267d64">
     <rect x="1150" y="240" width="12" height="30"/>
     <rect x="1162" y="220" width="12" height="20"/>
@@ -145,19 +151,24 @@
   <!-- Pixel grass animation -->
   <g fill="#32866a">
     <rect x="155" y="238" width="8" height="32">
-      <animate attributeName="y"
+      <animate
+        attributeName="y"
         values="238;232;238"
-        dur="2.5s" repeatCount="indefinite"/>
+        dur="2.5s"
+        repeatCount="indefinite"/>
     </rect>
     <rect x="163" y="222" width="8" height="48">
-      <animate attributeName="y"
+      <animate
+        attributeName="y"
         values="222;228;222"
-        dur="2.5s" repeatCount="indefinite"/>
+        dur="2.5s"
+        repeatCount="indefinite"/>
     </rect>
   </g>
 
   <!-- Swimming fish -->
   <g>
+    <!-- Position: left to right to left -->
     <animateTransform
       attributeName="transform"
       type="translate"
@@ -166,13 +177,13 @@
       dur="18s"
       repeatCount="indefinite"/>
 
-    <!-- Direction: right, then left -->
+    <!-- Direction: turn at both endpoints -->
     <g>
       <animateTransform
         attributeName="transform"
         type="scale"
-        values="1 1;-1 1;-1 1;1 1"
-        keyTimes="0;0.499;0.501;1"
+        values="1 1;1 1;-1 1;-1 1;1 1"
+        keyTimes="0;0.4999;0.5;0.9999;1"
         dur="18s"
         repeatCount="indefinite"/>
 
