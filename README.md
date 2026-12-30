@@ -3,7 +3,7 @@
 其实我是一个天使但是很多人不知道这件事。
 
 <p align="center">
-  <img src="assets/aquarium.svg?v=20261230" alt="Pixel aquarium with a little orange fish" width="100%">
+  <img src="assets/aquarium.svg?v=20261230-2" alt="Pixel aquarium with a little orange fish" width="100%">
 </p>
 
 ## Projects
