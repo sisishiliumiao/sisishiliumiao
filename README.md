@@ -1,6 +1,6 @@
 # Hi, I'm sisishiliumiao
 
-这条鱼叫Sisyfish，是西西弗斯的远房表亲，它在这里游不自由泳。
+这条鱼叫西西鮄䲉（Sisyfish），是西西弗斯（Sisyphus）的远房表亲，它在这里游不自由泳。
 
 This fish is called Sisyfish, a distant cousin of Sisyphus, swimming the unfreestyle here.
 
