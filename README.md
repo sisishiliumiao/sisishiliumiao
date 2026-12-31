@@ -1,6 +1,7 @@
 # Hi, I'm sisishiliumiao
 
-其实我是一个天使但是很多人不知道这件事。
+这条鱼叫Sisyfish，是西西弗斯的远房表亲，它在这里游不自由泳。
+This fish is called Sisyfish, a distant cousin of Sisyphus, swimming the unfreestyle here.
 
 <p align="center">
   <img src="assets/aquarium.svg?v=20261230-2" alt="Pixel aquarium with a little orange fish" width="100%">
